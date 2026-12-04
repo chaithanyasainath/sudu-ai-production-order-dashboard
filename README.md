@@ -7,8 +7,7 @@ most urgent work first.
 **Candidate:** Chaithanya Sainath Guttula — Full Stack Developer pre-interview task
 (issued 3 Dec 2026, due Tue 8 Dec 2026)
 
-> **Video walkthrough:** to be added by the candidate after recording.
-> (No video file is included in this repository.)
+> **Video walkthrough:** [video-walkthrough.mp4 (6 min 37 sec)](video-walkthrough.mp4) — narrated walkthrough of the dashboard, order creation, status updates, priority score, API/tests and architecture. Narration is synthetic (generated voice-over); the full re-recording script is in [VIDEO_SCRIPT.md](VIDEO_SCRIPT.md).
 
 ## Quick start
 
